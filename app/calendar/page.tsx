@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Header } from '@/components/Header';
 
-const CALENDAR_URL = 'https://calendar.app.google/Ma7EfFAWvoMACg457';
+const CALENDAR_URL = 'https://slotly.unfoldata.com/gareth-hughes';
 
 export const metadata: Metadata = {
   title: 'Calendar',
